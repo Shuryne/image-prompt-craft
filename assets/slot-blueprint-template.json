@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "shard": 1,
+    "pillar": "Commercial & Branding",
+    "track": "ecom-beauty-skincare",
+    "language": "en",
+    "aspect_ratio": "4:5",
+    "lighting_key": "high-key/bright",
+    "concept_seed": "Frosted glass serum bottle hovering over crystal glacier ice prisms in bright morning light"
+  },
+  {
+    "id": 2,
+    "shard": 1,
+    "pillar": "Cinema, Photo & History",
+    "track": "photo-clean-solo-humanist",
+    "language": "zh",
+    "aspect_ratio": "2:3",
+    "lighting_key": "high-key/bright",
+    "concept_seed": "Sixty-year-old Hangzhou umbrella artisan threading silk cords onto bamboo ribs by sunlit wooden window"
+  },
+  {
+    "id": 3,
+    "shard": 1,
+    "pillar": "Games, Comics & Anime",
+    "track": "game-production-pbr",
+    "language": "en",
+    "aspect_ratio": "4:3",
+    "lighting_key": "high-key/bright",
+    "concept_seed": "Studio PBR material callout sheet displaying 6 distinct surface spheres with roughness and metallic notes"
+  },
+  {
+    "id": 4,
+    "shard": 1,
+    "pillar": "Viral Creative & Tactile",
+    "track": "creative-miniature-in-objects",
+    "language": "en",
+    "aspect_ratio": "3:4",
+    "lighting_key": "high-key/bright",
+    "concept_seed": "Miniature Parisian corner bakery encapsulated inside a crystal-clear mechanical keyboard keycap"
+  }
+]

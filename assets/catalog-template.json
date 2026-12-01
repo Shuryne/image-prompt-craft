@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "description": "Example batch prompt catalog for image-prompt-craft.",
+  "items": [
+    {
+      "id": 1,
+      "track": "ecom-beauty-skincare",
+      "track_label": "Editorial Beauty & Skincare",
+      "title": "Hyaluronic Serum Glacier Ice Dropper",
+      "language": "en",
+      "lighting_key": "high-key/bright",
+      "requires_reference": false,
+      "placeholders": [],
+      "final": [
+        {
+          "path": "prompts/001.md",
+          "aspect_ratio": "4:5"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "track": "photo-clean-solo-humanist",
+      "track_label": "Solo Clean Humanist Portrait",
+      "title": "杭州西湖畔油纸伞匠人穿线伞骨肖像",
+      "language": "zh",
+      "lighting_key": "high-key/bright",
+      "requires_reference": false,
+      "placeholders": [],
+      "final": [
+        {
+          "path": "prompts/002.md",
+          "aspect_ratio": "2:3"
+        }
+      ]
+    }
+  ]
+}
